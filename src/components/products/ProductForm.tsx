@@ -388,12 +388,6 @@ export function ProductForm({
                       <HStack spacing={4} flexWrap="wrap" color="gray.600" fontSize="sm">
                         <Text>
                           <Text as="span" fontWeight="semibold" color="gray.700">
-                            {es.products.currentTotal}:
-                          </Text>{" "}
-                          {product.quantity}
-                        </Text>
-                        <Text>
-                          <Text as="span" fontWeight="semibold" color="gray.700">
                             {es.products.availableTotal}:
                           </Text>{" "}
                           {watchedQuantity ?? product.availableQty}
